@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rozcore Tech — AI automation & web development</title>
+<meta name="description" content="I help businesses automate repetitive tasks, build websites and apps, and get their digital operations in order — starting with one small, affordable trial.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Rozcore Tech — AI automation & web development">
+<meta property="og:description" content="I help businesses automate repetitive tasks, build websites and apps, and get their digital operations in order — starting with one small, affordable trial.">
+<meta property="og:url" content="https://rozcore-tech.pl/en/">
+<meta property="og:image" content="https://rozcore-tech.pl/og-rozcore.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rozcore Tech — AI automation & web development">
+<meta name="twitter:description" content="I help businesses automate repetitive tasks, build websites and apps, and get their digital operations in order — starting with one small, affordable trial.">
+<meta name="twitter:image" content="https://rozcore-tech.pl/og-rozcore.png">
+<link rel="canonical" href="https://rozcore-tech.pl/en/">
+<link rel="alternate" hreflang="pl" href="https://rozcore-tech.pl/">
+<link rel="alternate" hreflang="en" href="https://rozcore-tech.pl/en/">
+<link rel="alternate" hreflang="x-default" href="https://rozcore-tech.pl/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Rozcore Tech",
+  "url": "https://rozcore-tech.pl/en/",
+  "image": "https://rozcore-tech.pl/og-rozcore.png",
+  "logo": "https://rozcore-tech.pl/og-rozcore.png",
+  "description": "AI automation, digitization, and web development for small and medium businesses — remote, worldwide.",
+  "telephone": "+48794163435",
+  "email": "rozcoretech@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rzeszów",
+    "addressRegion": "Podkarpackie",
+    "addressCountry": "PL"
+  },
+  "areaServed": "Worldwide",
+  "founder": {
+    "@type": "Person",
+    "name": "Oliwier Sroka"
+  }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --ink: #14161b;
+    --surface: #1b1e24;
+    --surface-2: #23262e;
+    --text: #eef0f2;
+    --text-soft: #a6acb8;
+    --text-faint: #6e7483;
+    --border: #30343d;
+    --blue: #4d72a0;
+    --blue-strong: #628bbd;
+    --orange: #d97a3f;
+    --orange-strong: #e8935c;
+    --on-orange: #1a0f08;
+    --on-blue: #0d141c;
+    --focus: #d97a3f;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --ink: #f3f1ec;
+      --surface: #ffffff;
+      --surface-2: #ece7dc;
+      --text: #1b1e23;
+      --text-soft: #4b505c;
+      --text-faint: #7b808c;
+      --border: #ddd7c8;
+      --blue: #35506f;
+      --blue-strong: #24405c;
+      --orange: #c06634;
+      --orange-strong: #a1521f;
+      --on-orange: #fff6ef;
+      --on-blue: #f1f5fa;
+      --focus: #c06634;
+    }
+  }
+  :root[data-theme="light"] {
+    --ink: #f3f1ec;
+    --surface: #ffffff;
+    --surface-2: #ece7dc;
+    --text: #1b1e23;
+    --text-soft: #4b505c;
+    --text-faint: #7b808c;
+    --border: #ddd7c8;
+    --blue: #35506f;
+    --blue-strong: #24405c;
+    --orange: #c06634;
+    --orange-strong: #a1521f;
+    --on-orange: #fff6ef;
+    --on-blue: #f1f5fa;
+    --focus: #c06634;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--text);
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.005em;
+    line-height: 0.98;
+    text-wrap: balance;
+    margin: 0;
+    color: var(--text);
+  }
+  p { margin: 0; }
+  a { color: inherit; }
+  ::selection { background: var(--orange); color: var(--on-orange); }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+  .eyebrow {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--orange);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .eyebrow::before { content: "//"; color: var(--text-faint); }
+
+  /* ---------- header ---------- */
+  header.site {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--ink) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  header.site .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 20px; padding-top: 16px; padding-bottom: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand svg { flex-shrink: 0; }
+  .brand .wordmark {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 1.32rem;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+  .brand .wordmark span { color: var(--blue); font-weight: 600; }
+  nav.primary { display: flex; align-items: center; gap: 6px; }
+  nav.primary a {
+    text-decoration: none; color: var(--text-soft); font-weight: 600;
+    font-size: 0.92rem; padding: 9px 13px; border-radius: 4px;
+    transition: color 0.15s ease, background 0.15s ease;
+  }
+  nav.primary a:hover { color: var(--text); background: var(--surface); }
+  .header-right { display: flex; align-items: center; gap: 10px; }
+  .lang-switch {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; font-weight: 600;
+    color: var(--text-soft); text-decoration: none; padding: 8px 11px;
+    border: 1.5px solid var(--border); border-radius: 4px;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+  .lang-switch:hover { color: var(--text); border-color: var(--text-faint); }
+  .menu-toggle {
+    display: none; flex-direction: column; justify-content: center; gap: 5px;
+    width: 38px; height: 38px; background: transparent; border: 1.5px solid var(--border);
+    border-radius: 4px; cursor: pointer; padding: 0; align-items: center;
+  }
+  .menu-toggle span { width: 18px; height: 2px; background: var(--text); display: block; transition: transform 0.2s ease, opacity 0.2s ease; }
+  .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; font-weight: 700; font-size: 0.92rem;
+    padding: 12px 20px; border-radius: 3px; border: none; cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn--primary { background: var(--orange); color: var(--on-orange); }
+  .btn--primary:hover { background: var(--orange-strong); }
+  .btn--ghost { background: transparent; border: 1.5px solid var(--border); color: var(--text); }
+  .btn--ghost:hover { border-color: var(--text-faint); }
+  .btn--block { width: 100%; justify-content: center; padding: 14px 20px; font-size: 0.98rem; }
+
+  /* ---------- hero ---------- */
+  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border); }
+  .hero-inner {
+    position: relative; z-index: 1;
+    padding: 76px 0 72px;
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: center;
+  }
+  .hero h1 {
+    margin-top: 16px;
+    font-size: clamp(2.5rem, 4.6vw, 3.9rem);
+  }
+  .hero h1 .hl { color: var(--orange); }
+  .hero-sub {
+    margin-top: 20px; max-width: 54ch; color: var(--text-soft); font-size: 1.08rem;
+  }
+  .hero-ctas { display: flex; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+  .hero-reticle {
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .hero-reticle svg { width: 100%; max-width: 420px; height: auto; }
+  .reticle-spin { animation: spin 70s linear infinite; transform-origin: 210px 210px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .hero-reticle .tag {
+    position: absolute; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem;
+    color: var(--text-faint); letter-spacing: 0.08em;
+  }
+  .hero-reticle .tag--nw { top: 6%; left: 2%; }
+  .hero-reticle .tag--se { bottom: 6%; right: 2%; }
+
+  /* ---------- sections ---------- */
+  .section { padding: 72px 0; border-bottom: 1px solid var(--border); }
+  .section-head { max-width: 62ch; margin-bottom: 40px; }
+  .section-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin-top: 12px; }
+  .section-head p { color: var(--text-soft); margin-top: 14px; font-size: 1.02rem; }
+
+  /* intro / "why different" */
+  .intro-block { max-width: 76ch; }
+  .intro-block .lead { font-size: 1.14rem; font-weight: 600; color: var(--text); }
+  .intro-block p + p { margin-top: 18px; color: var(--text-soft); font-size: 1rem; }
+  .intro-block .lead + p { margin-top: 18px; }
+
+  /* quote / differentiation panel */
+  .quote-panel {
+    border-left: 3px solid var(--orange);
+    background: var(--surface);
+    border-radius: 0 8px 8px 0;
+    padding: 30px 34px;
+    max-width: 76ch;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text);
+    line-height: 1.65;
+  }
+
+  /* services */
+  .service-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .service-card { background: var(--surface); padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+  .service-card .tag-row { display: flex; align-items: center; gap: 12px; }
+  .service-card .num { font-family: 'IBM Plex Mono', monospace; color: var(--blue); font-size: 0.82rem; border: 1px solid var(--border); border-radius: 20px; padding: 3px 10px; }
+  .service-card h3 { font-size: 1.5rem; text-transform: none; font-weight: 700; letter-spacing: 0; }
+  .service-card > p { color: var(--text-soft); font-size: 0.98rem; }
+  .service-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
+  .service-card li { display: flex; gap: 10px; font-size: 0.92rem; color: var(--text-soft); align-items: baseline; }
+  .service-card li::before { content: "▸"; color: var(--orange); flex-shrink: 0; }
+  /* process */
+  .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .process-step { position: relative; padding-top: 18px; border-top: 2px solid var(--border); }
+  .process-step .num { font-family: 'IBM Plex Mono', monospace; color: var(--orange); font-size: 0.8rem; }
+  .process-step h3 { font-size: 1.3rem; margin-top: 10px; text-transform: none; font-weight: 700; letter-spacing: 0; }
+  .process-step p { margin-top: 8px; color: var(--text-soft); font-size: 0.92rem; }
+
+  /* checklist (who this is for) */
+  .checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .checklist li { background: var(--surface); padding: 20px 24px; display: flex; gap: 14px; align-items: baseline; font-size: 1rem; color: var(--text); }
+  .checklist li .chk { color: var(--orange); font-family: 'IBM Plex Mono', monospace; font-weight: 700; flex-shrink: 0; }
+
+  /* faq */
+  .faq-list { display: grid; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .faq-item { background: var(--surface); }
+  .faq-item summary {
+    cursor: pointer; padding: 20px 24px; font-weight: 700; font-size: 1.02rem;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary .plus { font-family: 'IBM Plex Mono', monospace; color: var(--orange); font-size: 1.1rem; flex-shrink: 0; transition: transform 0.2s ease; }
+  .faq-item[open] summary .plus { transform: rotate(45deg); }
+  .faq-item .faq-a { padding: 0 24px 22px; color: var(--text-soft); font-size: 0.95rem; max-width: 68ch; }
+
+  /* contact */
+  .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; }
+  .contact-info h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin-top: 12px; }
+  .contact-info p { color: var(--text-soft); margin-top: 16px; font-size: 1.02rem; max-width: 42ch; }
+  .contact-direct { margin-top: 28px; display: grid; gap: 12px; }
+  .contact-direct a {
+    text-decoration: none; color: var(--text); font-weight: 600; font-size: 1.05rem;
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .contact-direct a:hover { color: var(--orange); }
+  .contact-direct span.plain { font-weight: 600; font-size: 1.05rem; display: inline-flex; align-items: center; gap: 10px; }
+  .contact-direct .lbl { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--text-faint); width: 62px; flex-shrink: 0; }
+
+  form#contact-form { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 30px; display: grid; gap: 18px; }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .field { display: grid; gap: 7px; }
+  .field label { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); }
+  .field input, .field textarea {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 4px;
+    padding: 12px 13px; color: var(--text); font-family: inherit; font-size: 0.96rem;
+  }
+  .field input::placeholder, .field textarea::placeholder { color: var(--text-faint); }
+  .field textarea { resize: vertical; min-height: 90px; }
+  .hp-field { position: absolute; left: -9999px; }
+  .form-note { font-size: 0.82rem; color: var(--text-faint); }
+  #form-status { font-size: 0.92rem; font-weight: 600; min-height: 1.2em; }
+  #form-status.ok { color: #7fb77e; }
+  #form-status.err { color: var(--orange); }
+
+  /* footer */
+  footer.site { padding: 44px 0 36px; }
+  footer.site .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer.site .brand .wordmark { font-size: 1.1rem; }
+  footer.site .f-right { display: flex; align-items: center; gap: 22px; font-size: 0.85rem; color: var(--text-faint); flex-wrap: wrap; }
+  footer.site .f-right a { text-decoration: none; color: var(--text-faint); }
+  footer.site .f-right a:hover { color: var(--orange); }
+
+  @media (max-width: 920px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-reticle { display: none; }
+    .service-grid { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .menu-toggle { display: flex; }
+    nav.primary {
+      display: none; position: absolute; top: 100%; left: 0; right: 0;
+      flex-direction: column; gap: 2px; background: var(--surface);
+      border-bottom: 1px solid var(--border); padding: 10px 28px 16px;
+    }
+    nav.primary.open { display: flex; }
+    nav.primary a { padding: 12px 10px; }
+    header.site .wrap { position: relative; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 18px; }
+    .process-grid { grid-template-columns: 1fr; }
+    .field-row { grid-template-columns: 1fr; }
+    footer.site .wrap { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="32" stroke="var(--blue)" stroke-width="9"/>
+        <circle cx="50" cy="50" r="11" fill="var(--orange)"/>
+        <line x1="50" y1="2" x2="50" y2="20" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="50" y1="80" x2="50" y2="98" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="2" y1="50" x2="20" y2="50" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="80" y1="50" x2="98" y2="50" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+      <span class="wordmark">Rozcore <span>Tech</span></span>
+    </a>
+    <nav class="primary" id="primary-nav" aria-label="Main menu">
+      <a href="#how-it-works">How I Work</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-right">
+      <a class="lang-switch" href="/">PL</a>
+      <a class="btn btn--primary" href="#contact">Get in touch</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">AI automation, digitization & web development</span>
+        <h1>I target exactly what's eating up the most time in&nbsp;your <span class="hl">business.</span></h1>
+        <p class="hero-sub">I help businesses, big and small, get their processes, data, and online presence in order — before we even talk about AI. No bloated rollouts, no guessing what "might come in handy". I start with one small, low-cost trial.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--primary" href="#contact">Send your details →</a>
+          <a class="btn btn--ghost" href="#how-it-works">See how I work</a>
+        </div>
+      </div>
+      <div class="hero-reticle" aria-hidden="true">
+        <svg viewBox="0 0 420 420" width="420" height="420">
+          <g class="reticle-spin">
+            <circle cx="210" cy="210" r="160" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+            <circle cx="210" cy="210" r="128" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="4 10"/>
+            <line x1="210" y1="20" x2="210" y2="70" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+            <line x1="210" y1="350" x2="210" y2="400" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+            <line x1="20" y1="210" x2="70" y2="210" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+            <line x1="350" y1="210" x2="400" y2="210" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <circle cx="210" cy="210" r="86" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+          <circle cx="210" cy="210" r="20" fill="var(--orange)"/>
+        </svg>
+        <span class="tag tag--nw mono">// SCANNING</span>
+        <span class="tag tag--se mono">TARGET: BUSYWORK</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2>How we'll work together.</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <span class="num mono">01</span>
+          <h3>Call & Diagnosis</h3>
+          <p>A short, free call about where your business stands today — what eats up the most time, where your data could use more order, whether your website is actually doing its job. No selling at this stage.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">02</span>
+          <h3>One Concrete Trial</h3>
+          <p>I pick ONE concrete piece — a process to automate, an area to organize, a part of your site — not your whole business at once. Cheap, fast to deliver, easy to evaluate.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">03</span>
+          <h3>Checking the Result</h3>
+          <p>We check together whether the trial actually worked — whether it changed something real, not just looked good on paper. Only then do we talk about expanding further.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">04</span>
+          <h3>Scaling Up</h3>
+          <p>If the trial worked, I scale it to other areas — at a pace that makes sense for your business, not for my sales calendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>Four kinds of support.</h2>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="tag-row"><span class="num">A</span></div>
+          <h3>Diagnosis & Consulting</h3>
+          <p>For businesses that aren't sure yet what's worth automating. I analyze your processes, point out specific spots with real automation potential — and tell you honestly where AI doesn't make sense, instead of selling you something you don't need.</p>
+          <ul>
+            <li>A map of your processes — what happens, who does it, how long it takes</li>
+            <li>A prioritized list of spots with real automation potential, ranked by payoff</li>
+            <li>A clear "no" wherever automation simply isn't worth it</li>
+            <li>A recommendation for the first trial — what to start with, and in what order</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="tag-row"><span class="num">B</span></div>
+          <h3>Implementation / Build</h3>
+          <p>For businesses that already know (or figured it out with me during diagnosis) which process to automate. I build the actual tool and roll it out step by step, starting with a small trial.</p>
+          <ul>
+            <li>Automatic reading and categorizing of invoices / accounting documents</li>
+            <li>First-line customer inquiry handling — multilingual, multichannel</li>
+            <li>Support preparing compliance documentation (ISO, industry certifications)</li>
+            <li>Automated preliminary quoting based on an inquiry or technical drawing</li>
+            <li>Quality-control support (computer vision) on production lines</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="tag-row"><span class="num">C</span></div>
+          <h3>Websites & Apps</h3>
+          <p>I design and build business websites — standalone, or as part of a bigger automation (e.g. a form that feeds straight into your system). One person handles the whole thing, so the site and the automation don't clash. If you need more than a website — a simple web app or a client portal — I build that too, on request.</p>
+          <ul>
+            <li>Design built around your brand, not reheated from a template</li>
+            <li>A contact form that actually delivers the lead where it needs to go</li>
+            <li>Fast, cheap hosting instead of a slow, expensive CMS</li>
+            <li>Full access to the code, or ongoing changes on request — whichever you need</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="tag-row"><span class="num">D</span></div>
+          <h3>Business Digitization</h3>
+          <p>For businesses still running on paper, spreadsheets, and the owner's memory. Before AI even enters the conversation, there has to be something to automate — I help bring your processes and data together in one digital place.</p>
+          <ul>
+            <li>Audit of current tools and processes (paper, spreadsheets, loose systems)</li>
+            <li>Choosing and rolling out tools that fit your business — off-the-shelf or custom-built, depending on what's needed</li>
+            <li>Getting your documentation and data organized in one place</li>
+            <li>A rollout plan broken into stages, at your business's own pace</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why work with me</span>
+        <h2>One person, start to finish.</h2>
+      </div>
+      <div class="intro-block">
+        <p class="lead">No account managers, no hand-offs between departments — you talk to the person actually doing the work, from the first message to delivery.</p>
+        <p>I keep every engagement small and concrete on purpose: one process, one feature, one clear deliverable at a time. That's what lets me move faster than typical fully-custom, build-everything-from-scratch projects — and it's also what keeps the result something you can judge before committing to more.</p>
+        <p>I'll tell you plainly if something isn't worth automating, or if a simpler off-the-shelf tool would do the job better than custom code. Less flash, more things that actually work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Who this is for</span>
+        <h2>This is a good fit if…</h2>
+      </div>
+      <ul class="checklist">
+        <li><span class="chk">→</span>You run a manufacturing, logistics, service, or retail business</li>
+        <li><span class="chk">→</span>You don't have an in-house IT team and don't want a massive, months-long project</li>
+        <li><span class="chk">→</span>You'd rather start with a small, testable trial than sign a big, multi-year contract</li>
+        <li><span class="chk">→</span>You want to know the real cost before committing to a full rollout</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What sets me apart</span>
+        <h2>Less, but certain — instead of a lot, unproven.</h2>
+      </div>
+      <div class="quote-panel">
+        I don't promise results until I've verified they're actually achievable. If something needs access to data your business may not even have in digital form yet, I'll say so upfront instead of promising "full automation" from day one. Every proposal you get is clearly labeled: this can be done right away, and this needs to be checked on-site first.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2>What people usually ask.</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>I don't have an IT team — is that a problem?<span class="plus">+</span></summary>
+          <div class="faq-a">No. Most of my first trials are designed exactly for businesses without an in-house technical team — I handle the technical side, you focus on your business.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Is this expensive?<span class="plus">+</span></summary>
+          <div class="faq-a">I start with a small, cheaply-scoped trial, not a big contract. The exact cost depends on scope — I set it after the diagnosis, not upfront.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Will AI replace my employees?<span class="plus">+</span></summary>
+          <div class="faq-a">No — my approach is about supporting your team on repetitive, tedious tasks, not replacing people. Good automation gives your employees more time for the things they're actually needed for.</div>
+        </details>
+        <details class="faq-item">
+          <summary>I don't know what's worth automating in my business<span class="plus">+</span></summary>
+          <div class="faq-a">That's exactly what the first free call is for — I'll help you find a concrete, sensible starting point.</div>
+        </details>
+        <details class="faq-item">
+          <summary>I have something in mind, but I don't know if it's even possible<span class="plus">+</span></summary>
+          <div class="faq-a">I'd argue almost anything can be automated — it's not a question of whether it's possible, just how long it'll take to build. Tell me what you're thinking of, and I'll tell you how long it would realistically take.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I hire you for just a website or just digitization, without AI automation?<span class="plus">+</span></summary>
+          <div class="faq-a">Yes. These are separate services — you can order any one of them on its own and add the rest later if needed. You don't have to take everything at once.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Let's start with a conversation, not a proposal</span>
+          <h2>20 minutes is enough.</h2>
+          <p>I don't send ready-made quotes without talking first. Message or call — 20 minutes is enough to figure out if there's something in your business that's actually worth automating.</p>
+          <div class="contact-direct">
+            <a href="tel:+48794163435"><span class="lbl mono">TEL</span>+48 794 163 435</a>
+            <a href="mailto:rozcoretech@gmail.com"><span class="lbl mono">MAIL</span>rozcoretech@gmail.com</a>
+            <span class="plain"><span class="lbl mono">BASED</span>Rzeszów, Poland — working remotely worldwide</span>
+          </div>
+        </div>
+
+        <form id="contact-form">
+          <input type="hidden" name="access_key" value="c32e1172-969f-4ba0-9e52-224155dfb5e1">
+          <input type="hidden" name="subject" value="New inquiry from Rozcore Tech site (EN)">
+          <input type="hidden" name="from_name" value="Contact form — Rozcore Tech">
+          <p class="hp-field"><label>Leave this field empty: <input name="botcheck"></label></p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Full name*</label>
+              <input id="f-name" name="name" type="text" required placeholder="Jane Smith">
+            </div>
+            <div class="field">
+              <label for="f-company">Company name*</label>
+              <input id="f-company" name="company" type="text" required placeholder="Company name">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-email">Email*</label>
+              <input id="f-email" name="email" type="email" required placeholder="jane@company.com">
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone (optional)</label>
+              <input id="f-phone" name="phone" type="tel" placeholder="+1 ...">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-availability">Best time to reach you (optional)</label>
+            <input id="f-availability" name="availability" type="text" placeholder="e.g. weekdays after 4pm CET">
+          </div>
+          <div class="field">
+            <label for="f-message">Message (optional)</label>
+            <textarea id="f-message" name="message" placeholder="What do you do / what would you like to automate?"></textarea>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Send →</button>
+          <p id="form-status" role="status"></p>
+          <p class="form-note">The data controller is Oliwier Sroka, trading as Rozcore Tech (NIP/VAT ID: 8133961406), Rzeszów, Poland — contact: rozcoretech@gmail.com. Information submitted through this form is used only to respond to your inquiry and is not kept longer than necessary. You have the right to access, correct, or delete your data, and to file a complaint with Poland's data protection authority (UODO).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="26" height="26" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="32" stroke="var(--blue)" stroke-width="9"/>
+        <circle cx="50" cy="50" r="11" fill="var(--orange)"/>
+        <line x1="50" y1="2" x2="50" y2="20" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="50" y1="80" x2="50" y2="98" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="2" y1="50" x2="20" y2="50" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+        <line x1="80" y1="50" x2="98" y2="50" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+      <span class="wordmark">Rozcore <span>Tech</span></span>
+    </a>
+    <div class="f-right">
+      <span>© 2026 Oliwier Sroka — Rozcore Tech, VAT ID 8133961406, Rzeszów, Poland</span>
+      <a href="tel:+48794163435">+48 794 163 435</a>
+      <a href="mailto:rozcoretech@gmail.com">rozcoretech@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var menuToggle = document.getElementById('menu-toggle');
+  var primaryNav = document.getElementById('primary-nav');
+  menuToggle.addEventListener('click', function(){
+    var isOpen = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  var form = document.getElementById('contact-form');
+  var formStatus = document.getElementById('form-status');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fd = new FormData(form);
+    var payload = {};
+    fd.forEach(function(v,k){ payload[k] = v; });
+    formStatus.textContent = "Sending...";
+    formStatus.className = "";
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function(res){ return res.json().then(function(data){ return { ok: res.ok, data: data }; }); })
+      .then(function(result){
+        if (!result.ok || !result.data.success) { throw new Error(result.data && result.data.message); }
+        formStatus.textContent = "Thanks! I'll get back to you as soon as I can.";
+        formStatus.className = "ok";
+        form.reset();
+      }).catch(function(){
+        formStatus.textContent = "Something went wrong — please email rozcoretech@gmail.com directly.";
+        formStatus.className = "err";
+      });
+  });
+</script>
+
+</body>
+</html>
