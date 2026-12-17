@@ -28,25 +28,76 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Rozcore Tech",
-  "url": "https://rozcore-tech.pl/",
-  "image": "https://rozcore-tech.pl/og-rozcore.png",
-  "logo": "https://rozcore-tech.pl/og-rozcore.png",
-  "description": "Automatyzacje AI, cyfryzacja i strony internetowe dla firm w Polsce, od małych po duże.",
-  "telephone": "+48794163435",
-  "email": "rozcoretech@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Rzeszów",
-    "addressRegion": "Podkarpackie",
-    "addressCountry": "PL"
-  },
-  "areaServed": "PL",
-  "founder": {
-    "@type": "Person",
-    "name": "Oliwier Sroka"
-  }
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://rozcore-tech.pl/#business",
+      "name": "Rozcore Tech",
+      "url": "https://rozcore-tech.pl/",
+      "image": "https://rozcore-tech.pl/og-rozcore.png",
+      "logo": "https://rozcore-tech.pl/og-rozcore.png",
+      "description": "Automatyzacje AI, cyfryzacja i strony internetowe dla firm w Polsce, od małych po duże.",
+      "telephone": "+48794163435",
+      "email": "rozcoretech@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Oliwier Sroka"
+      },
+      "sameAs": [
+        "https://share.google/efBl0DQ3DUZQYS5t9",
+        "https://www.linkedin.com/in/oliwier-sroka"
+      ],
+      "areaServed": [
+        "Rzeszów", "Kraków", "Lublin", "Kielce", "Tarnów", "Krosno",
+        "Przemyśl", "Nowy Sącz", "Mielec", "Stalowa Wola", "Tarnobrzeg",
+        "Dębica", "Jarosław", "Sandomierz", "Zamość", "Chełm"
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Diagnoza i doradztwo AI",
+      "serviceType": "Doradztwo w zakresie automatyzacji procesów",
+      "provider": { "@id": "https://rozcore-tech.pl/#business" },
+      "areaServed": [
+        "Rzeszów", "Kraków", "Lublin", "Kielce", "Tarnów", "Krosno",
+        "Przemyśl", "Nowy Sącz", "Mielec", "Stalowa Wola", "Tarnobrzeg",
+        "Dębica", "Jarosław", "Sandomierz", "Zamość", "Chełm"
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Wdrożenia automatyzacji AI",
+      "serviceType": "Automatyzacja procesów biznesowych",
+      "provider": { "@id": "https://rozcore-tech.pl/#business" },
+      "areaServed": [
+        "Rzeszów", "Kraków", "Lublin", "Kielce", "Tarnów", "Krosno",
+        "Przemyśl", "Nowy Sącz", "Mielec", "Stalowa Wola", "Tarnobrzeg",
+        "Dębica", "Jarosław", "Sandomierz", "Zamość", "Chełm"
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Strony i aplikacje dla firm",
+      "serviceType": "Tworzenie stron i aplikacji internetowych",
+      "provider": { "@id": "https://rozcore-tech.pl/#business" },
+      "areaServed": [
+        "Rzeszów", "Kraków", "Lublin", "Kielce", "Tarnów", "Krosno",
+        "Przemyśl", "Nowy Sącz", "Mielec", "Stalowa Wola", "Tarnobrzeg",
+        "Dębica", "Jarosław", "Sandomierz", "Zamość", "Chełm"
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Cyfryzacja firmy",
+      "serviceType": "Cyfryzacja i porządkowanie danych firmowych",
+      "provider": { "@id": "https://rozcore-tech.pl/#business" },
+      "areaServed": [
+        "Rzeszów", "Kraków", "Lublin", "Kielce", "Tarnów", "Krosno",
+        "Przemyśl", "Nowy Sącz", "Mielec", "Stalowa Wola", "Tarnobrzeg",
+        "Dębica", "Jarosław", "Sandomierz", "Zamość", "Chełm"
+      ]
+    }
+  ]
 }
 </script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
